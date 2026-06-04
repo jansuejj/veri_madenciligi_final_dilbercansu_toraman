@@ -1,0 +1,2 @@
+# veri_madenciligi_final_dilbercansu_toraman
+Veri Madenciliği Final Projesi
